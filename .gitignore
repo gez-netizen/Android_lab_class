@@ -1,11 +1,10 @@
 *.iml
-.gradle
-/local.properties
+.gradle/
+local.properties
 .idea/
 .kotlin/
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
